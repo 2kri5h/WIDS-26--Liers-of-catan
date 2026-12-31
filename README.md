@@ -8,12 +8,6 @@
 | `results.txt` | Win rates from the runs, with the commands used |
 | `catan_rules_cheatsheet.md` | One-page rules summary |
 
-## Week 0 checklist
-- [ ] Play 2-3 games yourself (colonist.io or friends). Yours to do.
-- [x] Set up Catanatron and simulate games
-- [x] Read the engine and trace a turn
-- [x] Bot vs random, 100+ games: PipBot won 498-500 of 500 vs 3 random bots, 500 of 500 1v1
-- [ ] Make the bot your own (your mentor wants each student's bot to be their own work)
 
 ## Ideas to make PipBot yours
 1. **Longest Road.** PipBot almost never takes it (avg 0.03-0.2 per game). Build roads toward the next spot even when one is already reachable, or race for Longest Road once you have 4+ connected roads.
